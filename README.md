@@ -67,4 +67,4 @@ The analysis uses elevation and slope information to identify areas that may be 
 Vijayawada, Andhra Pradesh, India.
 ## Project Screenshot
 
-[Vijayawada Flood Map](./06_Screenshots/Vijayawada_Flood_Map.png.png)
+[Vijayawada Flood Map](06_Screenshots/Vijayawada_Flood_Map.png.png)
