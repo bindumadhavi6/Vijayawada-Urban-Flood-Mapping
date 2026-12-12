@@ -30,7 +30,7 @@ This is an educational screening exercise, not a validated flood-risk assessment
 
 ## Project Screenshot
 
-[Vijayawada Flood Map](06_Screenshots/Vijayawada_Flood_Map.png.png)
+[Vijayawada Flood Map](./06_Screenshots/Vijayawada_Flood_Map.png.png)
 ## Location
 Vijayawada, Andhra Pradesh, India.
 
