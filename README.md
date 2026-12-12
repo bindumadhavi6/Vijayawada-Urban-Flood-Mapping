@@ -28,9 +28,9 @@ Elevation and slope thresholds were used to identify areas for preliminary terra
 ## Limitations
 This is an educational screening exercise, not a validated flood-risk assessment. It does not include rainfall, drainage capacity, historical flood records, or hydrological modelling.
 
-## Project Map
+## Project Screenshot
 
-[Vijayawada Flood Susceptibility Map](Vijayawada_Flood_Map.png.png)
+[Vijayawada Flood Map](06_Screenshots/Vijayawada_Flood_Map.png.png)
 ## Location
 Vijayawada, Andhra Pradesh, India.
 
